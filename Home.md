@@ -1,1 +1,3 @@
-Welcome to the QiuQiu wiki!
+## QiuQiu相关配置和使用指南
+
+* [数据节点XML配置](config.md)
