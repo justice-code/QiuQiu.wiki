@@ -1,3 +1,3 @@
 ## QiuQiu相关配置和使用指南
 
-* [数据节点XML配置](config.md)
+* [数据节点XML配置](config)
