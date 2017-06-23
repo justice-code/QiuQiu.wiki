@@ -2,3 +2,4 @@
 
 * [数据节点XML配置](config)
 * [AOP配置](AOP配置)
+* [mapper配置](mapper)
